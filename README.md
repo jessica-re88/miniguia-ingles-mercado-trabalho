@@ -17,7 +17,7 @@ Os principais objetivos são:
 
 ## 📚 Curadoria de Fontes
 
-As seguintes fontes foram selecionadas para compor o caderno temático no NotebookLM:
+Essas são algumas das fontes que foram selecionadas para compor o caderno temático no NotebookLM:
 
 - https://www.bbc.co.uk/learningenglish  
 - https://www.businessenglishpod.com/  
@@ -120,3 +120,10 @@ Além disso, evidenciou a importância da engenharia de prompts e da prática co
 "Explique expressões corporativas em inglês com exemplos"
 "Crie um diálogo de reunião em inglês com tradução"
 "Liste perguntas comuns de entrevista em inglês com respostas sugeridas"
+
+## 🧠 Mapa Mental do Conteúdo
+Abaixo está o mapa mental gerado no NotebookLM para organizar os principais tópicos estudados:
+
+![Mapa Mental - NotebookLM](https://raw.githubusercontent.com/jessica-re88/miniguia-ingles-mercado-trabalho/main/NotebookLM%20Mind%20Map.png)
+
+
